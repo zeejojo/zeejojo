@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm *Zel*! 👩‍💻
 
-<!--
-**zeejojo/zeejojo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A BSIT student at the Polytechnic University of the Philippines – Sto. Tomas Campus
 
-Here are some ideas to get you started:
+Welcome to my GitHub! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is where I keep the projects I build, experiment with new ideas, and document what I'm learning along the way.
+
+## About Me
+
+- 🌙 Night owl developer.
+- 🤫 Quiet > music when I'm coding.
+- 🎨 UI and front-end are my favorite parts of a project.
+- 🎮 I enjoy building games and experimenting with new ideas.
+- 🔒 Curious about cybersecurity.
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,cpp,js,python,mysql,git,github,vscode,figma,blender" />
+</p>
